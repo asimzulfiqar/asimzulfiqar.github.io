@@ -98,7 +98,7 @@
       "url": "https://www.fiverr.com/emmiasim67",
       "startDate": "2017-12",
       "endDate": "2022-09",
-      "summary": "I have successfully completed over 300 projects with positive feedback on Fiverr and Upwork, providing a wide range of services including embedded systems (Arduino, Raspberry Pi, ESP8266, ESP32, Nrf52), IoT development and cloud integration (MQTT, HTTP, AWS, IoT Azure, TTN), online STEM training, mobile app development, computer programming (Python, Java, C, C++), and technical content writing. My work spans various industries, such as healthcare, gaming, automation, and agriculture, where I have leveraged my expertise in embedded systems and IoT to deliver solutions that consistently exceed client expectations.",
+      "summary": "Completed 300+ IoT and embedded systems projects on Fiverr and Upwork with a 5.0/5.0 rating across 241+ Fiverr reviews (Top Rated Seller). Delivered production systems spanning embedded hardware (Arduino, Raspberry Pi, ESP8266, ESP32, nRF52, Controllino PLC), IoT protocols & cloud/observability (MQTT, LoRaWAN, TTN, HTTP, AWS, Azure IoT, Grafana, Prometheus, InfluxDB), full-stack IoT web/mobile apps (Django, Android, Firebase), online STEM training, and technical writing across agriculture, hospitality, telecom, automation, and healthcare.",
       "highlights": [
         "Arduino",
         "Raspberry Pi",
@@ -437,13 +437,6 @@
       "startDate": "2025",
       "endDate": "2025",
       "summary": "Reviewed \"Practical IoT Handbook: Programming IoT by Implementing Hands-On Projects with Arduino, Python, and Raspberry Pi\" by Rodrigo J. Hernandez."
-    },
-    {
-      "organization": "Packt Publishing",
-      "position": "Technical Reviewer — Hands-On Artificial Intelligence for IoT (2nd Ed.)",
-      "startDate": "2025",
-      "endDate": "2025",
-      "summary": "Reviewed \"Hands-On Artificial Intelligence for IoT, Second Edition\" by Dr. Amita Kapoor, covering AI/ML techniques applied to IoT sensor data and edge devices."
     },
     {
       "organization": "Packt Publishing",

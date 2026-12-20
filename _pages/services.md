@@ -9,7 +9,7 @@ nav_order: 4
 
 ## IoT Consulting & Development
 
-With **300+ completed IoT projects** across industrial monitoring, agriculture, e-commerce analytics, and embedded systems, I help businesses build practical, production-ready IoT solutions.
+With **300+ completed IoT projects** and a **5.0 / 5.0 rating across 241 client reviews** on Fiverr, I help businesses build practical, production-ready IoT, IIoT, and observability solutions.
 
 ---
 
@@ -94,13 +94,22 @@ Comprehensive documentation, testing, deployment assistance, and optional ongoin
 
 ## Project Examples
 
-**Industrial Equipment Monitoring** - Real-time monitoring system deployed across 12 facilities. 35% reduction in downtime, $200K+ annual savings.
-
-**Smart Agriculture** - LoRaWAN sensor networks for 8 farms. 40% water reduction, 25% yield increase.
-
-**E-Commerce Analytics** - Real-time analytics platform handling 50M+ events/day for 15+ businesses.
+- **[GTS Monitor — Precision Beekeeping IoT Platform](/projects/gts-monitor/)**: Full-stack Django + LoRaWAN (Akenza) platform combining weather forecasts and sensor telemetry to forecast flowering periods for optimal hive placement.
+- **[Hotel Room Automation System (50+ Rooms)](/projects/hotel-room/)**: Centralized Raspberry Pi + EMQX MQTT + Node-RED control platform with automated CSV-to-flow provisioning and InfluxDB/Grafana/Prometheus monitoring.
+- **[Enterprise Network Monitoring Platform](/projects/monitoring-and-grafana/)**: Unified Prometheus, Grafana Cloud, Loki, and SNMP observability stack across Huawei, MikroTik, and Cisco infrastructure.
+- **[Industrial Car Wash Automation System](/projects/car-wash/)**: Controllino MAXI PLC controller with a 5-state finite state machine, payment pulse integration, safety interlocks, LED progress strips, and thermal receipt printing.
 
 [View all projects →](/projects/)
+
+---
+
+## Client Feedback
+
+> *"Like always I'm very happy with the outcome of this project. Asim has a deep understanding of what he is doing and is always very helpful and has good ideas."* — Ongoing IoT Client (Switzerland)
+
+> *"Amazing work by Asim. I presented him with a problem that had no public solution... Asim was extremely professional in his approach and was able to assist with an extremely fast turnaround time."* — Embedded & IoT Client (Australia)
+
+> *"Top Rated Seller for a reason! He delivered exactly what he promised... Outstanding experience, highly recommended!"* — Repeat Client (5.0 / 5.0 across 241 Fiverr reviews)
 
 ---
 
@@ -110,6 +119,7 @@ Whether you need a complete IoT system, technical consultation, or team training
 
 **📧 Email**: [asimzulfiqar67@gmail.com](mailto:asimzulfiqar67@gmail.com)
 **💼 LinkedIn**: [linkedin.com/in/asimzulfiqar](https://www.linkedin.com/in/asimzulfiqar)
+**⭐ Fiverr**: [fiverr.com/emmiasim67](https://www.fiverr.com/emmiasim67) *(5.0 / 5.0 · 241 reviews)*
 **🌐 Website**: [highvoltages.co](https://www.highvoltages.co)
 
 **Typical response time**: Within 24 hours

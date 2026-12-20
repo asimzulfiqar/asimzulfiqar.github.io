@@ -1,6 +1,7 @@
 {
   "scripts": {
-    "build:cv": "node scripts/generate_cv_pdf.js"
+    "build:cv": "node scripts/generate_cv_pdf.js",
+    "sync:goodreads": "node scripts/sync_goodreads.js"
   },
   "devDependencies": {
     "@shopify/prettier-plugin-liquid": "1.4.0",

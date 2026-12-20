@@ -1,0 +1,36 @@
+name: Sync Goodreads Bookshelf
+
+on:
+  schedule:
+    # Runs daily at 06:00 UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Sync Goodreads shelves into _pages/bookshelf.md
+        env:
+          GOODREADS_RSS_KEY: ${{ secrets.GOODREADS_RSS_KEY }}
+          GOODREADS_USER_ID: "47764030"
+        run: |
+          node scripts/sync_goodreads.js
+
+      - name: Commit and push updates if changed
+        run: |
+          if [ -n "$(git status --porcelain _pages/bookshelf.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add _pages/bookshelf.md
+            git commit -m "chore: sync Goodreads bookshelf"
+            git push
+          else
+            echo "No Goodreads bookshelf changes."
+          fi

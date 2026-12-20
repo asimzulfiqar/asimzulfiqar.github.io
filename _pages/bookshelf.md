@@ -13,6 +13,7 @@ Reading has always been where my engineering side meets curiosity about how peop
 
 ## Currently Reading
 
+<!-- GOODREADS:CURRENTLY_READING:START -->
 - **Gödel, Escher, Bach: An Eternal Golden Braid** — *Douglas R. Hofstadter*
 - **The Reconstruction of Religious Thought in Islam** — *Muhammad Iqbal*
 - **Fundamentals of Software Architecture: An Engineering Approach** — *Mark Richards & Neal Ford*
@@ -21,8 +22,12 @@ Reading has always been where my engineering side meets curiosity about how peop
 - **Daily Rituals: How Artists Work** — *Mason Currey*
 - **ABC of Reading** — *Ezra Pound*
 - **Isaac Asimov: Short Stories, Volume 1** — *Isaac Asimov*
+<!-- GOODREADS:CURRENTLY_READING:END -->
 
 ---
+
+<!-- GOODREADS:RECENTLY_READ:START -->
+<!-- GOODREADS:RECENTLY_READ:END -->
 
 ## Favorite Reads
 

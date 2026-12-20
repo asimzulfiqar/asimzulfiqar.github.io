@@ -8,15 +8,14 @@ profile:
   align: right
   image: profile-pic.jpg
   image_circular: false # keep the profile image square
-  more_info: >
-    <p>Munich, Germany 85716</p>
+  more_info:
 
 news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Hi, I'm Asim—an IoT consultant, embedded systems engineer, and technical author based in Munich, Germany.
+Hi, I'm Asim—an IoT consultant, embedded systems engineer, and technical author.
 
 ## What I Do
 
@@ -57,15 +56,3 @@ The best projects are the ones where technology disappears into the background a
 ## Let's Connect
 
 I'm always interested in challenging IoT projects, technical collaborations, and opportunities to share knowledge. If you're working on something interesting or need help with an IoT system, let's talk.
-
-📧 [asimzulfiqar67@gmail.com](mailto:asimzulfiqar67@gmail.com)
-💼 [LinkedIn](https://www.linkedin.com/in/asimzulfiqar)
-🐙 [GitHub](https://github.com/asimzulfiqar)
-🎓 [Google Scholar](https://scholar.google.com/citations?user=FRDKmj0AAAAJ&hl)
-🌐 [highvoltages.co](https://www.highvoltages.co)
-
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->

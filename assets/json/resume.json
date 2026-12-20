@@ -353,7 +353,7 @@
   "publications": [
     {
       "name": "Connectivity for Connected Things: A Practical Guide to Protocol Selection, Integration, and Real-World IoT Networking",
-      "publisher": "Forthcoming (Manuscript Completed)",
+      "publisher": "Apress (Manuscript Completed — Forthcoming)",
       "releaseDate": "2026",
       "url": "https://books.google.de/books/about/Connectivity_for_Connected_Things.html?id=fzVy0gEACAAJ&redir_esc=y",
       "summary": "Finished authoring Connectivity for Connected Things (upcoming publication), a practical, end-to-end reference guide covering IoT protocol selection, integration, and real-world networking across MQTT, CoAP, AMQP, HTTP/REST, LoRaWAN, Zigbee, BLE, and NB-IoT."

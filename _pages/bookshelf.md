@@ -7,7 +7,7 @@ nav: true
 nav_order: 8
 ---
 
-Reading has always been where my engineering side meets curiosity about how people think, communicate, and build meaningful work. Below is a curated selection from my [Goodreads profile](https://www.goodreads.com/user/show/47764030-asim-zulfiqar) (63+ books read).
+Reading has always been where my engineering side meets curiosity about how people think, communicate, and build meaningful work. Below is a curated selection from my [Goodreads profile](https://www.goodreads.com/user/show/47764030-asim-zulfiqar).
 
 ---
 

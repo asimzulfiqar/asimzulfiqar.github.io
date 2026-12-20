@@ -1,0 +1,54 @@
+# Asim Zulfiqar
+
+> IoT & IIoT Engineer, Scientific Programmer at Leibniz-Rechenzentrum (LRZ), PhD Candidate at Technical University of Munich (TUM), Technical Author, and Founder of High Voltages.
+
+## Overview
+Asim Zulfiqar is an embedded systems and Internet of Things (IoT / IIoT) engineer, researcher, and published technical author with 300+ completed freelance and research projects. His work spans end-to-end IoT systems—from ESP32, Arduino, Raspberry Pi, and PLC firmware to LoRaWAN, MQTT, Modbus, InfluxDB, Grafana, Prometheus, Ansible, and Django cloud platforms.
+
+## Current Roles & Research
+- **Scientific Programmer for IoT Research Projects** — Leibniz-Rechenzentrum (LRZ): Real-time IoT sensor data pipelines (LoRaWAN, TTN, MQTT), REST APIs, InfluxDB/Grafana dashboards, Prometheus alerting, and Ansible cloud automation.
+- **PhD Candidate** — Technical University of Munich (TUM): Researching *Energy Management for Smart IoT Devices*.
+- **Founder & Content Creator** — [High Voltages](https://www.highvoltages.co) & [YouTube (@HighVoltages)](https://www.youtube.com/@highvoltages): 60+ technical articles, 83+ video tutorials, 9.2K+ subscribers, and 1M+ combined views.
+
+## Authored Books
+- **Connectivity for Connected Things: A Practical Guide to Protocol Selection, Integration, and Real-World IoT Networking** (Apress, manuscript completed, forthcoming) — https://books.google.de/books/about/Connectivity_for_Connected_Things.html?id=fzVy0gEACAAJ&redir_esc=y
+- **Hands-on ESP32 with Arduino IDE: Unleash the power of IoT with ESP32 and build exciting projects with this practical guide** (Packt Publishing, 2024, ISBN 978-1837638031) — https://www.packtpub.com/en-us/product/hands-on-esp32-with-arduino-ide-9781837638031. Adopted as a university course reference at KTH Royal Institute of Technology (Sweden) and NTUST (Taiwan), and recommended at Macquarie University, Telkom University, UPC, and Hong Kong Polytechnic University.
+
+## Peer-Reviewed Research Papers
+- **Telemetry for Quantum Systems in HPC Centers** — ISC High Performance 2025 Research Paper Proceedings (IEEE Xplore: https://ieeexplore.ieee.org/abstract/document/11018264)
+- **Quantum Computer Metrics and HPC Center Environmental Sensor Data Analysis Towards Fidelity Prediction** — 2023 IEEE International Conference on Quantum Computing and Engineering (QCE) (IEEE Xplore: https://ieeexplore.ieee.org/abstract/document/10313863)
+
+## Technical Book Reviews
+- **Raspberry Pi and MQTT Essentials** by Dhairya Parikh (Packt Publishing) — https://www.packtpub.com/en-us/product/raspberry-pi-and-mqtt-essentials-9781803244488
+- **Practical IoT Handbook: Programming IoT by Implementing Hands-On Projects with Arduino, Python, and Raspberry Pi** by Rodrigo J. Hernandez (BPB Publications) — https://bpbonline.com/products/practical-iot-handbook
+- **IoT for Beginners** (Currently reviewing)
+
+## Notable Projects & Open Source
+- **GTS Monitor (Precision Beekeeping IoT Platform)**: https://asimzulfiqar.github.io/projects/gts-monitor/
+- **Hotel Room Automation System (50+ Rooms, EMQX MQTT + Node-RED)**: https://asimzulfiqar.github.io/projects/hotel-room/
+- **Enterprise Network Monitoring Platform (Prometheus + Grafana Cloud + Loki)**: https://asimzulfiqar.github.io/projects/monitoring-and-grafana/
+- **Industrial Car Wash Automation (Controllino MAXI PLC)**: https://asimzulfiqar.github.io/projects/car-wash/
+- **SensorSim (C++ Synthetic Sensor Library for Arduino/ESP32)**: https://github.com/asimzulfiqar/SensorSim
+- **Open-Source Grafana IoT Plugins**: `Extra-time-series-grafana-plugin`, `Stats-Column-Panel`, `custom-dashboard-list`, `MQTT-control-panel`, `Grafana-Device-Action-Panel`, `Device-Card-Metadata`
+
+## Key Pages on This Site
+- About: https://asimzulfiqar.github.io/
+- Projects: https://asimzulfiqar.github.io/projects/
+- Services (IoT Consulting & Development): https://asimzulfiqar.github.io/services/
+- Publications & Book Reviews: https://asimzulfiqar.github.io/publications/
+- Curriculum Vitae (Web): https://asimzulfiqar.github.io/cv/
+- Curriculum Vitae (PDF): https://asimzulfiqar.github.io/assets/pdf/zulfiqar_asim_cv.pdf
+- Open-Source Repositories: https://asimzulfiqar.github.io/repositories/
+- Blog (Writing & Reflections): https://asimzulfiqar.github.io/blog/
+- Bookshelf: https://asimzulfiqar.github.io/bookshelf/
+
+## Official Profiles
+- GitHub: https://github.com/asimzulfiqar
+- LinkedIn: https://www.linkedin.com/in/asimzulfiqar/
+- Google Scholar: https://scholar.google.com/citations?user=FRDKmj0AAAAJ&hl=en
+- High Voltages Blog: https://www.highvoltages.co
+- YouTube: https://www.youtube.com/@highvoltages
+- Fiverr (5.0/5.0, 241 reviews): https://www.fiverr.com/emmiasim67
+- Upwork (5.0/5.0 rated): https://www.upwork.com/freelancers/~012975abfd9e1972de
+- Goodreads: https://www.goodreads.com/user/show/47764030-asim-zulfiqar
+- Contact: mailto:asimzulfiqar67@gmail.com

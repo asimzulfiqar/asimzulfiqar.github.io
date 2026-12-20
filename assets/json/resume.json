@@ -75,21 +75,20 @@
     {
       "name": "High Voltages",
       "location": "Remote",
-      "position": "IoT content creator",
+      "position": "IoT Content Creator & Founder",
       "url": "https://highvoltages.co",
       "startDate": "2017-12",
       "endDate": "Present",
-      "summary": "I created and managed high-quality content for How-to blogs and video tutorials on IoT protocols, embedded systems, and Python programming, covering over 50 topics. My work garnered over 1 million views across a blog and YouTube channel. I utilized technical writing skills to simplify complex concepts for a non-technical audience, leveraged SEO techniques to enhance content visibility, and applied content marketing strategies to boost engagement. Additionally, I conducted extensive research to ensure accuracy and stay updated on industry trends.",
+      "summary": "Created and manage High Voltages (highvoltages.co and @HighVoltages on YouTube), publishing 60+ technical articles and 83+ video tutorials on MQTT, ESP32, Arduino, Raspberry Pi, Node-RED, LoRa, and Python. Built a community of 9.2K+ YouTube subscribers with over 1 million combined views across the blog and YouTube channel.",
       "highlights": [
-        "API development",
-        "Arduino",
-        "Internet of things (IoT)",
-        "Raspberry pi",
-        "Content creation",
-        "Blogging",
         "MQTT",
-        "Cloud computing",
-        "IoT Networks"
+        "ESP32",
+        "Arduino",
+        "Raspberry Pi",
+        "Node-RED",
+        "YouTube (9.2K+ subs, 83+ videos)",
+        "Technical Blogging (60+ articles)",
+        "1M+ Views"
       ]
     },
     {
@@ -478,7 +477,7 @@
       "name": "Programming & Frameworks",
       "level": "Advanced",
       "icon": "fa-solid fa-laptop",
-      "keywords": ["Python", "Django", "C", "C++", "JavaScript", "Java", "Shell Scripting", "MATLAB"]
+      "keywords": ["Python", "Django", "C", "C++", "TypeScript", "JavaScript", "Java", "Shell Scripting", "MATLAB"]
     },
     {
       "name": "Technical Writing & Content Creation",
@@ -513,12 +512,20 @@
   ],
   "projects": [
     {
-      "name": "Extra Time Series Panel (Open-Source Grafana Plugin)",
-      "summary": "Custom Grafana panel plugin extending standard time-series dashboards with one-click CSV/HTML/Image export, instant graph-to-table toggling, and a dedicated enlarge view for IoT telemetry.",
-      "highlights": ["Grafana", "TypeScript", "IoT Telemetry", "Open Source"],
+      "name": "SensorSim — Synthetic Sensor Data Library (Arduino / ESP32)",
+      "summary": "Lightweight, modular, and extensible C++ library for Arduino and ESP32 that generates realistic synthetic sensor data under configurable environmental conditions for testing and prototyping IoT pipelines.",
+      "highlights": ["C++", "ESP32", "Arduino", "IoT Simulation", "Open Source"],
       "startDate": "2025",
       "endDate": "Present",
-      "url": "https://github.com/asimzulfiqar"
+      "url": "https://github.com/asimzulfiqar/SensorSim"
+    },
+    {
+      "name": "Open-Source Grafana IoT Plugin Suite",
+      "summary": "Developed custom TypeScript Grafana panel plugins for real-time IoT and monitoring dashboards, including Extra Time Series Panel (one-click CSV/HTML/Image export, table toggle, enlarge view), Stats Column Panel (responsive mobile columns, DE/EN formatting, pie/donut charts), Custom Dashboard List (grouped operator status & freshness indicators), MQTT Control Panel, and Device Action/Metadata panels.",
+      "highlights": ["Grafana", "TypeScript", "MQTT", "IoT Telemetry", "Open Source"],
+      "startDate": "2025",
+      "endDate": "Present",
+      "url": "https://github.com/asimzulfiqar/Extra-time-series-grafana-plugin"
     },
     {
       "name": "IoT wearable social band – COSOT BAND",

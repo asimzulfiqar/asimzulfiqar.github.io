@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Asim Zulfiqar",
-    "label": "IoT developer and content creator",
+    "label": "IoT & IIoT Developer | PhD Candidate (TUM) | Published Author",
     "image": "",
     "email": "asimzulfiqar67@gmail.com",
     "phone": "+49 176 8495 4774",
     "url": "https://asimzulfiqar.github.io",
-    "summary": "IoT | Photonics | Cloud Computing | STEM Trainer | Technical Author and Content Creator",
+    "summary": "IoT | Photonics | Cloud Computing | Published Author | Tech Blogger and Content Creator",
     "location": {
       "city": "Munich",
       "countryCode": "DE",
@@ -40,17 +40,36 @@
       "endDate": "Present",
       "summary": "The work involved real-time IoT data collection using LoRaWAN, TTN, and MQTT, alongside the definition and implementation of REST APIs to facilitate the exchange of IoT sensor data. A web-based user interface was designed and implemented to connect InfluxDB with Grafana, enhancing data visualization. Additionally, automatic monitoring and alerting for data delivery were extended using Prometheus. The project also included virtual server management in the LRZ Compute Cloud, which was carried out using Ansible.",
       "highlights": [
-        "API development",
+        "Django",
+        "REST APIs",
         "Linux",
-        "Internet of things (IoT)",
+        "Shell Scripting",
+        "IoT",
         "Python",
         "InfluxDB",
         "Grafana",
         "Prometheus",
         "MQTT",
-        "Cloud computing",
-        "Ansible",
-        "IoT Networks"
+        "LoRaWAN",
+        "DevOps",
+        "Ansible"
+      ]
+    },
+    {
+      "name": "Packt Publishing",
+      "location": "Remote",
+      "position": "Book Author — Hands-on ESP32 with Arduino IDE",
+      "url": "https://www.packtpub.com/en-us/product/hands-on-esp32-with-arduino-ide-9781837638031",
+      "startDate": "2023-06",
+      "endDate": "2024-01",
+      "summary": "Authored Hands-on ESP32 with Arduino IDE, a practical guide to building real-world IoT solutions with ESP32, MQTT, HTTP, Wi-Fi, and BLE. Adopted as a course reference at KTH Royal Institute of Technology (Sweden) and NTUST (Taiwan), recommended in IoT curricula at Macquarie University (Australia), Telkom University (Indonesia), and UPC (Peru), and featured in Hong Kong Polytechnic University's IoT/i-Space resources.",
+      "highlights": [
+        "Technical Writing",
+        "ESP32",
+        "Arduino IDE",
+        "MQTT",
+        "BLE",
+        "IoT Architecture"
       ]
     },
     {
@@ -181,20 +200,20 @@
   ],
   "education": [
     {
-      "institution": "Technical University of Munich (TUM) / Leibniz-Rechenzentrum (LRZ)",
+      "institution": "Technical University of Munich (TUM)",
       "location": "Munich, Germany",
-      "url": "https://www.lrz.de/",
-      "area": "Internet of Things (IoT) and Embedded Systems",
-      "studyType": "PhD Candidate (In Progress)",
-      "startDate": "2024-01",
+      "url": "https://www.tum.de/",
+      "area": "Energy Management for Smart IoT Devices",
+      "studyType": "Doctor of Philosophy (PhD)",
+      "startDate": "2025-06",
       "endDate": "Present",
       "courses": [
-        "Sensor networks and real-time telemetry",
-        "Agricultural and HPC/Quantum IoT monitoring systems"
+        "Energy management for smart IoT devices",
+        "Sensor networks, real-time telemetry, and energy-aware computing"
       ]
     },
     {
-      "institution": "Osaka University",
+      "institution": "The University of Osaka",
       "location": "Osaka, Japan",
       "url": "http://pixnet.santannapisa.it/",
       "area": "Photonic Integrated Circuits, Sensors and NETworks - PIXNET",
@@ -202,7 +221,7 @@
       "startDate": "2022-03",
       "endDate": "2022-08",
       "score": "Excellent",
-      "courses": ["Thesis : Analysis of CFO in Eigenvalue domain."]
+      "courses": ["Thesis: Analysis of Carrier Frequency Offset (CFO) estimation method in eigenvalue domain."]
     },
     {
       "institution": "Aston University",
@@ -212,7 +231,7 @@
       "studyType": "Master of Science - Erasmus Mundus Joint Master Degree (EMJMD)",
       "startDate": "2021-09",
       "endDate": "2022-04",
-      "score": "Good",
+      "score": "Distinction",
       "courses": [
         "Modeling and characterization of fiber photonic devices",
         "Broadband wireless networks",
@@ -227,8 +246,8 @@
       "area": "Photonic Integrated Circuits, Sensors and NETworks - PIXNET",
       "studyType": "Master of Science - Erasmus Mundus Joint Master Degree (EMJMD)",
       "startDate": "2020-09",
-      "endDate": "2021-09",
-      "score": "Very Good",
+      "endDate": "2021-08",
+      "score": "Excellent",
       "courses": [
         "Communication Networks and Network Security",
         "Communication Theory and Digital Transmission",
@@ -292,6 +311,13 @@
       "summary": "Was Awarded bronze medal for securing 3rd position in the batch of 200 students."
     },
     {
+      "title": "Top Rated Seller",
+      "date": "2018-04",
+      "awarder": "Fiverr",
+      "url": "https://www.fiverr.com/emmiasim67",
+      "summary": "Awarded Top Rated Seller status upon completing 200+ IoT and embedded systems projects with consistently positive client feedback."
+    },
+    {
       "title": "Won Circuit designing Competition",
       "date": "2017-07",
       "awarder": "Sir Syed University of Engineering and Technology (SSUET)",
@@ -307,6 +333,24 @@
     }
   ],
   "certificates": [
+    {
+      "name": "Systems Thinking",
+      "date": "2025-12",
+      "issuer": "Technical University of Munich (TUM)",
+      "icon": "fa-solid fa-diagram-project"
+    },
+    {
+      "name": "ProLehre Onboarding: Start Your Journey to Effective Teaching",
+      "date": "2025-06",
+      "issuer": "Technical University of Munich (TUM)",
+      "icon": "fa-solid fa-chalkboard-user"
+    },
+    {
+      "name": "Zertifikat Deutsch / telc Deutsch B1",
+      "date": "2024-08",
+      "issuer": "telc gGmbH",
+      "icon": "fa-solid fa-language"
+    },
     {
       "name": "HiveMQ MQTT v3.1.1 Expert Certification Exam",
       "date": "2024",
@@ -397,6 +441,13 @@
     },
     {
       "organization": "Packt Publishing",
+      "position": "Technical Reviewer — Hands-On Artificial Intelligence for IoT (2nd Ed.)",
+      "startDate": "2025",
+      "endDate": "2025",
+      "summary": "Reviewed \"Hands-On Artificial Intelligence for IoT, Second Edition\" by Dr. Amita Kapoor, covering AI/ML techniques applied to IoT sensor data and edge devices."
+    },
+    {
+      "organization": "Packt Publishing",
       "position": "Technical Reviewer — Raspberry Pi and MQTT Essentials",
       "url": "https://www.google.com/search?kgmid=%2Fg%2F11s7ntytww&q=rasperyypi+and+mqtt+packt+raspberry+pi+and+mqtt+essentials",
       "startDate": "2022",
@@ -406,56 +457,69 @@
   ],
   "skills": [
     {
-      "name": "Online content creation",
-      "level": "Intermediate",
-      "icon": "fa-solid fa-pen",
-      "keywords": ["Blogging", "Technical writing", "Youtube", "Research", "SEO", "Digital Marketing"]
-    },
-    {
-      "name": "Internet of things",
-      "level": "Intermediate",
+      "name": "Internet of Things & Protocols",
+      "level": "Expert",
       "icon": "fa-solid fa-globe",
-      "keywords": ["IoT networks", "IoT protocols", "MQTT", "HTTP", "Sensing", "Smart devices", "WiFi", "BLE"]
+      "keywords": ["IoT / IIoT", "MQTT", "LoRaWAN", "Modbus", "HTTP/REST", "CoAP", "BLE", "Wi-Fi", "Node-RED", "Energy Management"]
     },
     {
-      "name": "Embedded development boards",
-      "level": "Intermediate",
+      "name": "Embedded Hardware & Firmware",
+      "level": "Expert",
       "icon": "fa-solid fa-lightbulb",
-      "keywords": ["Arduino", "Raspberry pi", "ESP32", "NRF boards"]
+      "keywords": ["ESP32", "ESP8266", "Raspberry Pi", "Arduino", "nRF52", "STM32", "Circuit Design", "PCB Prototyping"]
     },
     {
-      "name": "Databases",
-      "level": "Intermediate",
+      "name": "Cloud, DevOps & Monitoring",
+      "level": "Advanced",
       "icon": "fa-solid fa-database",
-      "keywords": ["InfluxDB", "Prometheus", "MariaDB", "mongoDB"]
+      "keywords": ["Grafana", "InfluxDB", "Prometheus", "Ansible", "Docker", "Kubernetes", "AWS IoT", "Azure IoT", "Linux", "MariaDB", "MongoDB"]
     },
     {
-      "name": "Programming Languages",
-      "level": "Intermediate",
+      "name": "Programming & Frameworks",
+      "level": "Advanced",
       "icon": "fa-solid fa-laptop",
-      "keywords": ["C", "C++", "Python", "Javascript", "MATLAB"]
+      "keywords": ["Python", "Django", "C", "C++", "JavaScript", "Java", "Shell Scripting", "MATLAB"]
+    },
+    {
+      "name": "Technical Writing & Content Creation",
+      "level": "Advanced",
+      "icon": "fa-solid fa-pen",
+      "keywords": ["Book Authoring", "Technical Reviewing", "Blogging", "YouTube (1M+ views)", "STEM Training", "SEO"]
     }
   ],
   "languages": [
     {
+      "language": "English",
+      "fluency": "Full Professional Proficiency (C1)",
+      "icon": "🇬🇧"
+    },
+    {
       "language": "German",
-      "fluency": "B1",
+      "fluency": "Professional Working Proficiency (telc B1)",
       "icon": "🇩🇪"
     },
     {
-      "language": "English",
-      "fluency": "C1",
-      "icon": "🇺🇸"
+      "language": "Urdu",
+      "fluency": "Native / Bilingual",
+      "icon": "🇵🇰"
     }
   ],
   "interests": [
     {
-      "name": "Internet of things",
+      "name": "Internet of Things & Energy-Aware Computing",
       "icon": "fa-solid fa-tag",
-      "keywords": ["IoT", "Smart devices", "Home automation"]
+      "keywords": ["IoT", "Smart Energy Management", "Smart Devices", "Home Automation", "Technical Education"]
     }
   ],
   "projects": [
+    {
+      "name": "Extra Time Series Panel (Open-Source Grafana Plugin)",
+      "summary": "Custom Grafana panel plugin extending standard time-series dashboards with one-click CSV/HTML/Image export, instant graph-to-table toggling, and a dedicated enlarge view for IoT telemetry.",
+      "highlights": ["Grafana", "TypeScript", "IoT Telemetry", "Open Source"],
+      "startDate": "2025",
+      "endDate": "Present",
+      "url": "https://github.com/asimzulfiqar"
+    },
     {
       "name": "IoT wearable social band – COSOT BAND",
       "summary": "Using NFC (Near Field Communication technology) to connect people and add value to human mobility, and to provide services where one's casual movement can be useful to others and increase the safety and convenience of daily life. Specifically, starting with COSOT (Model 1), which will be unveiled this time, we will sequentially increase the functions of COSOT to connect people to people, people to cities, and people to domestic commercial facilities. By doing so, we plan to create the safest, most enjoyable, and attractive Japan in the world, where people can feel the connection and “warmth” of others.",

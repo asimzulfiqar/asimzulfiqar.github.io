@@ -9,7 +9,7 @@ nav_order: 4
 
 ## IoT Consulting & Development
 
-With **230+ completed IoT projects** across industrial monitoring, agriculture, e-commerce analytics, and embedded systems, I help businesses build practical, production-ready IoT solutions.
+With **300+ completed IoT projects** across industrial monitoring, agriculture, e-commerce analytics, and embedded systems, I help businesses build practical, production-ready IoT solutions.
 
 ---
 
@@ -118,4 +118,4 @@ Whether you need a complete IoT system, technical consultation, or team training
 
 ---
 
-<small>_Freelance IoT developer since 2017 • 230+ completed projects • Scientific Programmer at Leibniz-Rechenzentrum • Published technical author_</small>
+<small>_Freelance IoT developer since 2017 • 300+ completed projects • Scientific Programmer at Leibniz-Rechenzentrum • PhD Candidate at TU Munich • Published technical author_</small>

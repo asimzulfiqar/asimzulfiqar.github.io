@@ -24,10 +24,22 @@ module ExternalPosts
     end
 
     def fetch_from_rss(site, src)
-      xml = HTTParty.get(src['rss_url']).body
-      return if xml.nil?
-      feed = Feedjira.parse(xml)
-      process_entries(site, src, feed.entries)
+      attempts = 0
+      begin
+        attempts += 1
+        response = HTTParty.get(src['rss_url'], timeout: 20)
+        xml = response&.body
+        return if xml.nil? || xml.strip.empty?
+        feed = Feedjira.parse(xml)
+        process_entries(site, src, feed.entries)
+      rescue StandardError => e
+        if attempts < 2
+          puts "Warning: failed to fetch #{src['rss_url']} (#{e.class}: #{e.message}); retrying..."
+          sleep 2
+          retry
+        end
+        puts "Warning: skipping external source #{src['name']} (#{e.class}: #{e.message})"
+      end
     end
 
     def process_entries(site, src, entries)

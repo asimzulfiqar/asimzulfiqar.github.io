@@ -25,7 +25,7 @@ With **300+ completed IoT projects** and a **5.0 / 5.0 rating across 241 client 
 - **Cloud integration**: AWS IoT, Azure IoT Hub, Google Cloud IoT, self-hosted solutions
 - **Data visualization**: InfluxDB, Grafana, custom dashboards
 
-**Industries served**: Manufacturing, agriculture, e-commerce, healthcare, smart buildings
+**Industries & use cases**: Industrial & machine monitoring, energy monitoring & optimization (metering/load analysis), smart agriculture & LoRaWAN sensing, smart buildings & hospitality (HVAC, occupancy, CO₂), enterprise network observability, and smart mobility
 
 ---
 
@@ -120,6 +120,7 @@ Whether you need a complete IoT system, technical consultation, or team training
 **📧 Email**: [asimzulfiqar67@gmail.com](mailto:asimzulfiqar67@gmail.com)
 **💼 LinkedIn**: [linkedin.com/in/asimzulfiqar](https://www.linkedin.com/in/asimzulfiqar)
 **⭐ Fiverr**: [fiverr.com/emmiasim67](https://www.fiverr.com/emmiasim67) *(5.0 / 5.0 · 241 reviews)*
+**🟢 Upwork**: [Upwork Profile](https://www.upwork.com/freelancers/~012975abfd9e1972de) *(5.0 / 5.0 rated)*
 **🌐 Website**: [highvoltages.co](https://www.highvoltages.co)
 
 **Typical response time**: Within 24 hours

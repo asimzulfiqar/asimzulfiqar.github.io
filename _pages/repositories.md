@@ -1,10 +1,10 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
-nav: false
-nav_order: 4
+title: Repositories
+description: Open-source IoT libraries, Grafana plugins, and embedded systems projects on GitHub.
+nav: true
+nav_order: 7
 ---
 
 ## GitHub users

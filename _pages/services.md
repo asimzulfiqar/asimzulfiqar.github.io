@@ -119,7 +119,7 @@ Whether you need a complete IoT system, technical consultation, or team training
 
 - <i class="fa-solid fa-envelope fa-fw"></i> [Email](mailto:asimzulfiqar67@gmail.com)
 - <i class="fa-brands fa-linkedin fa-fw"></i> [LinkedIn](https://www.linkedin.com/in/asimzulfiqar)
-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1.15em" height="1.15em" fill="currentColor" style="vertical-align:-0.18em;margin-right:0.2em;" aria-hidden="true"><path d="M16.25 16.25v-10h-10v-.625c0-1.034.841-1.875 1.875-1.875H10V0H8.125A5.632 5.632 0 0 0 2.5 5.625v.625H0V10h2.5v6.25H0V20h8.75v-3.75h-2.5V10h6.285v6.25H10V20h8.75v-3.75h-2.5z"/><circle cx="14.375" cy="1.875" r="1.875"/></svg> [Fiverr](https://www.fiverr.com/emmiasim67) *(5.0 / 5.0 · 241 reviews)*
+- <span style="display:inline-block;width:1.25em;text-align:center;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" style="vertical-align:-0.15em;" aria-hidden="true"><path d="M16.25 16.25v-10h-10v-.625c0-1.034.841-1.875 1.875-1.875H10V0H8.125A5.632 5.632 0 0 0 2.5 5.625v.625H0V10h2.5v6.25H0V20h8.75v-3.75h-2.5V10h6.285v6.25H10V20h8.75v-3.75h-2.5z"/><circle cx="14.375" cy="1.875" r="1.875"/></svg></span> [Fiverr](https://www.fiverr.com/emmiasim67) *(5.0 / 5.0 · 241 reviews)*
 - <i class="fa-brands fa-upwork fa-fw"></i> [Upwork](https://www.upwork.com/freelancers/~012975abfd9e1972de) *(5.0 / 5.0 rated)*
 - <i class="fa-solid fa-globe fa-fw"></i> [High Voltages](https://www.highvoltages.co)
 

@@ -11,6 +11,9 @@
       {% if site.last_updated %}
         Last updated: {{ 'now' | date: '%B %d, %Y' }}.
       {% endif %}
+      {% if site.enable_google_analytics %}
+        <a href="#" onclick="if(window.openCookieSettings){window.openCookieSettings();} return false;">Cookie Settings</a>
+      {% endif %}
     </div>
   </footer>
 {% else %}
@@ -29,6 +32,9 @@
       {% endif %}
       {% if site.last_updated %}
         Last updated: {{ 'now' | date: '%B %d, %Y' }}.
+      {% endif %}
+      {% if site.enable_google_analytics %}
+        <a href="#" onclick="if(window.openCookieSettings){window.openCookieSettings();} return false;">Cookie Settings</a>
       {% endif %}
     </div>
   </footer>

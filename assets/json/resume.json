@@ -4,9 +4,9 @@
     "label": "IoT developer and content creator",
     "image": "",
     "email": "asimzulfiqar67@gmail.com",
-    "phone": "+491764954774",
-    "url": "https://asimzulfiqar67.github.io",
-    "summary": "IoT | Photonics | Cloud Computing | STEM Trainer | Tech blogger and Content Creator",
+    "phone": "+49 176 8495 4774",
+    "url": "https://asimzulfiqar.github.io",
+    "summary": "IoT | Photonics | Cloud Computing | STEM Trainer | Technical Author and Content Creator",
     "location": {
       "city": "Munich",
       "countryCode": "DE",
@@ -14,9 +14,19 @@
     },
     "profiles": [
       {
-        "network": "Linkedin",
+        "network": "LinkedIn",
         "username": "asimzulfiqar",
         "url": "https://www.linkedin.com/in/asimzulfiqar/"
+      },
+      {
+        "network": "GitHub",
+        "username": "asimzulfiqar",
+        "url": "https://github.com/asimzulfiqar"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "FRDKmj0AAAAJ",
+        "url": "https://scholar.google.com/citations?user=FRDKmj0AAAAJ&hl=en"
       }
     ]
   },
@@ -92,7 +102,7 @@
       ]
     },
     {
-      "name": "First Code Acadmey (Remote)",
+      "name": "First Code Academy (Remote)",
       "location": "Hong Kong (Remote)",
       "position": "Online STEM & Coding Instructor",
       "startDate": "2021-10",
@@ -110,7 +120,7 @@
     {
       "name": "CNIT - Consorzio Nazionale Interuniversitario per le Telecomunicazioni",
       "location": "Pisa, Italy",
-      "position": "Online STEM & Coding Instructor",
+      "position": "IoT Software Developer",
       "url": "https://www.cnit.it/en/",
       "startDate": "2021-08",
       "endDate": "2021-12",
@@ -155,7 +165,6 @@
       "name": "Greenertronics",
       "location": "Karachi, Pakistan",
       "position": "Embedded System Engineer",
-      "url": "https://techtree.io",
       "startDate": "2018-05",
       "endDate": "2018-10",
       "summary": "I have experience working with development boards and microcontrollers like Arduino and Raspberry Pi, and I was responsible for optimizing the power consumption of DC fans.",
@@ -165,13 +174,25 @@
       "name": "Pakistan International Airlines",
       "location": "Karachi, Pakistan",
       "position": "Communications System Engineer (Internship)",
-      "url": "https://techtree.io",
       "startDate": "2018-08",
       "endDate": "2018-09",
       "summary": "I have learned about avionics and the communication technologies used by airlines and aircraft."
     }
   ],
   "education": [
+    {
+      "institution": "Technical University of Munich (TUM) / Leibniz-Rechenzentrum (LRZ)",
+      "location": "Munich, Germany",
+      "url": "https://www.lrz.de/",
+      "area": "Internet of Things (IoT) and Embedded Systems",
+      "studyType": "PhD Candidate (In Progress)",
+      "startDate": "2024-01",
+      "endDate": "Present",
+      "courses": [
+        "Sensor networks and real-time telemetry",
+        "Agricultural and HPC/Quantum IoT monitoring systems"
+      ]
+    },
     {
       "institution": "Osaka University",
       "location": "Osaka, Japan",
@@ -194,7 +215,7 @@
       "score": "Good",
       "courses": [
         "Modeling and characterization of fiber photonic devices",
-        "Broadband wirless networks",
+        "Broadband wireless networks",
         "Strategic Management and finance",
         "Project Management"
       ]
@@ -230,12 +251,12 @@
     {
       "institution": "Sir Syed University of Engineering and Technology (SSUET)",
       "location": "Karachi, Pakistan",
-      "url": "http://pixnet.santannapisa.it/",
+      "url": "https://www.ssuet.edu.pk/",
       "area": "Electronics Engineering",
       "studyType": "Bachelor of Science (BS)",
       "startDate": "2015-01",
       "endDate": "2019-12",
-      "score": "3.56 GPA out of 4 , Bronze medal (3rd postion)",
+      "score": "3.56 GPA out of 4, Bronze medal (3rd position)",
       "courses": [
         "Comp. Fundamental and Programming",
         "Calculus and Analytical Geometry",
@@ -250,15 +271,8 @@
         "Microprocessor and Microcontroller",
         "Digital Signal Processing",
         "Integrated Electronics",
-        "Embedded System",
         "Fundamental of Wireless Communication",
         "Embedded Systems"
-      ],
-      "Final Year project": "Physical Robotic Assistant",
-      "Activitis and Achievements": [
-        "won circuit designing competition at NUST Prowars, SPEC 16 (PAF KIET) and runner up at Procom (FAST university).",
-        "Won 1st and 2nd prizes in Dramatics competition held at Education Expo, Karachi.",
-        "3rd Position in the batch of 250 students and Tuition Fee waiver scholarship for an excellent performance."
       ]
     }
   ],
@@ -338,18 +352,56 @@
   ],
   "publications": [
     {
+      "name": "Connectivity for Connected Things: A Practical Guide to Protocol Selection, Integration, and Real-World IoT Networking",
+      "publisher": "Forthcoming (Manuscript Completed)",
+      "releaseDate": "2026",
+      "url": "https://books.google.de/books/about/Connectivity_for_Connected_Things.html?id=fzVy0gEACAAJ&redir_esc=y",
+      "summary": "Finished authoring Connectivity for Connected Things (upcoming publication), a practical, end-to-end reference guide covering IoT protocol selection, integration, and real-world networking across MQTT, CoAP, AMQP, HTTP/REST, LoRaWAN, Zigbee, BLE, and NB-IoT."
+    },
+    {
+      "name": "Telemetry for Quantum Systems in HPC Centers",
+      "publisher": "ISC High Performance / IEEE",
+      "releaseDate": "2025-06",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11018264",
+      "summary": "Co-authored a comprehensive IoT telemetry architecture to monitor and manage environmental conditions of operational quantum computing systems integrated into HPC centers."
+    },
+    {
       "name": "Hands-on ESP32 with Arduino IDE: Unleash the power of IoT with ESP32 and build exciting projects with this practical guide",
       "publisher": "Packt Publishing",
-      "releaseDate": "01.2024",
+      "releaseDate": "2024-01",
       "url": "https://books.google.de/books/about/Hands_on_ESP32_with_Arduino_IDE.html?id=5JnqEAAAQBAJ&redir_esc=y",
-      "summary": "I've authored \"Hands-on ESP32 with Arduino IDE,\" a practical guide for electronics enthusiasts and professionals interested in IoT development. This book explains the ESP32 microcontroller and Arduino IDE 2.0, offering clear instructions on sensor interfacing, network protocols, and building real-world IoT projects. Whether you're a beginner or have some electronics experience, this book empowers you to create smart, connected devices and delve into the exciting possibilities of IoT."
+      "summary": "Authored \"Hands-on ESP32 with Arduino IDE,\" a practical guide for electronics enthusiasts and professionals interested in IoT development, covering ESP32, Arduino IDE 2.0, sensor interfacing, network protocols, and real-world IoT projects."
     },
     {
       "name": "Quantum Computer Metrics and HPC Center Environmental Sensor Data Analysis Towards Fidelity Prediction",
-      "publisher": "IEEE",
-      "releaseDate": "09.2023",
+      "publisher": "IEEE (QCE 2023)",
+      "releaseDate": "2023-09",
       "url": "https://ieeexplore.ieee.org/document/10313863",
-      "summary": "I contributed in advancing environmental data monitoring and alerting for Quantum Computers, contributing to the implementation of sensors. My work ensures real-time tracking of crucial metrics and swift response to anomalies in HPCQC setups."
+      "summary": "Contributed to environmental data monitoring and alerting for Quantum Computers in HPCQC setups, implementing IoT sensors for real-time tracking of fidelity-affecting metrics."
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Technical Book Reviewing",
+      "position": "Technical Reviewer — IoT for Beginners",
+      "startDate": "2026",
+      "endDate": "Present",
+      "summary": "Currently serving as a technical reviewer for the upcoming book \"IoT for Beginners\", verifying technical accuracy, code examples, and practical clarity."
+    },
+    {
+      "organization": "BPB Publications",
+      "position": "Technical Reviewer — Practical IoT Handbook",
+      "startDate": "2025",
+      "endDate": "2025",
+      "summary": "Reviewed \"Practical IoT Handbook: Programming IoT by Implementing Hands-On Projects with Arduino, Python, and Raspberry Pi\" by Rodrigo J. Hernandez."
+    },
+    {
+      "organization": "Packt Publishing",
+      "position": "Technical Reviewer — Raspberry Pi and MQTT Essentials",
+      "url": "https://www.google.com/search?kgmid=%2Fg%2F11s7ntytww&q=rasperyypi+and+mqtt+packt+raspberry+pi+and+mqtt+essentials",
+      "startDate": "2022",
+      "endDate": "2022",
+      "summary": "Reviewed \"Raspberry Pi and MQTT Essentials\" by Dhairya Parikh, covering Raspberry Pi, MQTT brokers, Node-RED dashboards, and IoT prototypes."
     }
   ],
   "skills": [

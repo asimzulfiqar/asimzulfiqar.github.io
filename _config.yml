@@ -96,7 +96,7 @@ pinterest_id: # your pinterest id
 publons_id: # your ID on Publons
 quora_username: # your Quora username
 research_gate_profile: # your profile on ResearchGate
-scholar_userid: FRDKmj0AAAAJ&hl # your Google Scholar ID
+scholar_userid: FRDKmj0AAAAJ # your Google Scholar ID
 scopus_id: # your profile on Scopus
 semanticscholar_id: # your Semantic Scholar ID
 spotify_id: # your spotify id
@@ -113,7 +113,7 @@ youtube_id: highvoltages # your youtube channel id (youtube.com/@<youtube_id>)
 zotero_username: # your zotero username
 
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
+  Feel free to reach out via email or LinkedIn for IoT consulting, research collaborations, or technical writing inquiries.
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -162,7 +162,7 @@ giscus:
   lang: en
 
 # Disqus comments (DEPRECATED)
-disqus_shortname: al-folio # put your disqus shortname
+disqus_shortname: # put your disqus shortname
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
@@ -240,6 +240,7 @@ kramdown:
 include: ["_pages"]
 exclude:
   - bin/
+  - scripts/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
   - Dockerfile
@@ -324,8 +325,8 @@ display_categories: ["High-Voltages"] # these categories will be displayed on th
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Zulfiqar]
+  first_name: [Asim, A.]
 
   style: apa
   locale: en

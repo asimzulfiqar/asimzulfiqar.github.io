@@ -12,7 +12,7 @@ profile:
     <p>Munich, Germany 85716</p>
 
 news: false # includes a list of news items
-selected_papers: false # includes a list of papers marked as "selected={true}"
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
@@ -40,6 +40,19 @@ My work spans the full IoT stack:
 - **Cloud**: AWS IoT, Google Cloud IoT, Azure IoT Hub, InfluxDB, Grafana
 - **Specializations**: Industrial monitoring, agricultural IoT, sensor networks, data visualization
 
+## Author & Technical Reviewer
+
+### Books Authored
+
+- **[Connectivity for Connected Things](https://books.google.de/books/about/Connectivity_for_Connected_Things.html?id=fzVy0gEACAAJ&redir_esc=y)** *(Manuscript Completed — Upcoming Publication)*: A practical guide to protocol selection, integration, and real-world IoT networking.
+- **[Hands-on ESP32 with Arduino IDE](https://www.packtpub.com/en-us/product/hands-on-esp32-with-arduino-ide-9781837638031)** *(Packt Publishing, 2024)*: Unleash the power of IoT with ESP32 and build practical connected projects.
+
+### Technical Book Reviews
+
+- **[Raspberry Pi and MQTT Essentials](https://www.google.com/search?kgmid=%2Fg%2F11s7ntytww&q=rasperyypi+and+mqtt+packt+raspberry+pi+and+mqtt+essentials)** by Dhairya Parikh *(Packt Publishing)*
+- **Practical IoT Handbook: Programming IoT by Implementing Hands-On Projects with Arduino, Python, and Raspberry Pi** by Rodrigo J. Hernandez *(BPB Publications)*
+- **IoT for Beginners** *(Currently Reviewing)*
+
 ## Content Creation
 
 Beyond client work, I create **technical content** to share what I've learned:
@@ -61,11 +74,5 @@ I'm always interested in challenging IoT projects, technical collaborations, and
 📧 [asimzulfiqar67@gmail.com](mailto:asimzulfiqar67@gmail.com)
 💼 [LinkedIn](https://www.linkedin.com/in/asimzulfiqar)
 🐙 [GitHub](https://github.com/asimzulfiqar)
-🎓 [Google Scholar](https://scholar.google.com/citations?user=FRDKmj0AAAAJ&hl)
+🎓 [Google Scholar](https://scholar.google.com/citations?user=FRDKmj0AAAAJ&hl=en)
 🌐 [highvoltages.co](https://www.highvoltages.co)
-
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->

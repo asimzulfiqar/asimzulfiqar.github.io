@@ -5,7 +5,7 @@ title: CV
 nav: true
 nav_order: 5
 cv_pdf: zulfiqar_asim_cv.pdf
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
+description: Curriculum Vitae of Asim Zulfiqar — IoT Developer, Researcher, and Technical Author.
 toc:
   sidebar: left
 ---

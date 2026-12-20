@@ -1,13 +1,150 @@
 {% if site.enable_google_analytics %}
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() {
-      window.dataLayer.push(arguments);
+  <!-- GDPR Cookie Consent for Google Analytics (strict opt-in) -->
+  <style>
+    #ga-consent-banner {
+      position: fixed;
+      bottom: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2000;
+      max-width: 680px;
+      width: calc(100% - 2rem);
+      background-color: var(--global-bg-color, #ffffff);
+      color: var(--global-text-color, #111111);
+      border: 1px solid var(--global-divider-color, #d1d5db);
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+      padding: 1rem 1.25rem;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.9rem;
     }
-    gtag('js', new Date());
-    gtag('config', '{{ site.google_analytics }}');
+    #ga-consent-banner.visible {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    #ga-consent-banner p {
+      margin: 0;
+      flex: 1 1 320px;
+      line-height: 1.45;
+    }
+    #ga-consent-actions {
+      display: flex;
+      gap: 0.5rem;
+      flex-shrink: 0;
+    }
+    #ga-consent-banner button {
+      border-radius: 5px;
+      padding: 0.4rem 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      border: 1px solid var(--global-divider-color, #d1d5db);
+    }
+    #ga-consent-accept {
+      background-color: var(--global-theme-color, #b509ac);
+      color: #ffffff;
+      border-color: transparent !important;
+    }
+    #ga-consent-decline {
+      background-color: transparent;
+      color: var(--global-text-color, #111111);
+    }
+  </style>
+
+  <div id="ga-consent-banner" role="dialog" aria-live="polite" aria-label="Analytics cookie consent">
+    <p>
+      This site uses Google Analytics to understand traffic and improve content. Analytics cookies are only loaded if you accept.
+    </p>
+    <div id="ga-consent-actions">
+      <button type="button" id="ga-consent-decline">Decline</button>
+      <button type="button" id="ga-consent-accept">Accept</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var GA_ID = '{{ site.google_analytics }}';
+      var STORAGE_KEY = 'ga_analytics_consent';
+      var banner = document.getElementById('ga-consent-banner');
+      var acceptBtn = document.getElementById('ga-consent-accept');
+      var declineBtn = document.getElementById('ga-consent-decline');
+      var gaLoaded = false;
+
+      function loadGoogleAnalytics() {
+        if (gaLoaded || !GA_ID) return;
+        gaLoaded = true;
+        window['ga-disable-' + GA_ID] = false;
+
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+        document.head.appendChild(script);
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {
+          window.dataLayer.push(arguments);
+        };
+        window.gtag('js', new Date());
+        window.gtag('config', GA_ID, { anonymize_ip: true });
+      }
+
+      function clearAnalyticsCookies() {
+        window['ga-disable-' + GA_ID] = true;
+        document.cookie.split(';').forEach(function (cookie) {
+          var name = cookie.split('=')[0].trim();
+          if (name === '_ga' || name === '_gid' || name === '_gat' || name.indexOf('_ga_') === 0) {
+            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=.' + location.hostname + ';';
+          }
+        });
+      }
+
+      function showBanner() {
+        if (banner) banner.classList.add('visible');
+      }
+
+      function hideBanner() {
+        if (banner) banner.classList.remove('visible');
+      }
+
+      window.openCookieSettings = function () {
+        showBanner();
+      };
+
+      if (acceptBtn) {
+        acceptBtn.addEventListener('click', function () {
+          try {
+            localStorage.setItem(STORAGE_KEY, 'granted');
+          } catch (e) {}
+          hideBanner();
+          loadGoogleAnalytics();
+        });
+      }
+
+      if (declineBtn) {
+        declineBtn.addEventListener('click', function () {
+          try {
+            localStorage.setItem(STORAGE_KEY, 'denied');
+          } catch (e) {}
+          hideBanner();
+          clearAnalyticsCookies();
+        });
+      }
+
+      var saved = null;
+      try {
+        saved = localStorage.getItem(STORAGE_KEY);
+      } catch (e) {}
+
+      if (saved === 'granted') {
+        loadGoogleAnalytics();
+      } else if (saved !== 'denied') {
+        showBanner();
+      }
+    })();
   </script>
 {% endif %}
 {% if site.enable_cronitor_analytics %}

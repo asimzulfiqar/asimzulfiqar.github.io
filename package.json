@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "build:cv": "node scripts/generate_cv_pdf.js"
+  },
   "devDependencies": {
     "@shopify/prettier-plugin-liquid": "1.4.0",
     "prettier": "3.1.1"

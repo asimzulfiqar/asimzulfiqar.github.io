@@ -23,6 +23,6 @@ nav_order: 6
 
 ## Technical Book Reviews
 
-- **[Raspberry Pi and MQTT Essentials](https://www.google.com/search?kgmid=%2Fg%2F11s7ntytww&q=rasperyypi+and+mqtt+packt+raspberry+pi+and+mqtt+essentials)** by Dhairya Parikh *(Packt Publishing)*
-- **Practical IoT Handbook: Programming IoT by Implementing Hands-On Projects with Arduino, Python, and Raspberry Pi** by Rodrigo J. Hernandez *(BPB Publications)*
+- **[Raspberry Pi and MQTT Essentials](https://www.packtpub.com/en-us/product/raspberry-pi-and-mqtt-essentials-9781803244488)** by Dhairya Parikh *(Packt Publishing)*
+- **[Practical IoT Handbook: Programming IoT by Implementing Hands-On Projects with Arduino, Python, and Raspberry Pi](https://bpbonline.com/products/practical-iot-handbook)** by Rodrigo J. Hernandez *(BPB Publications)*
 - **IoT for Beginners** *(Currently Reviewing)*

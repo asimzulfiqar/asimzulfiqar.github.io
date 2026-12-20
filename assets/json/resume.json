@@ -434,6 +434,7 @@
     {
       "organization": "BPB Publications",
       "position": "Technical Reviewer — Practical IoT Handbook",
+      "url": "https://bpbonline.com/products/practical-iot-handbook",
       "startDate": "2025",
       "endDate": "2025",
       "summary": "Reviewed \"Practical IoT Handbook: Programming IoT by Implementing Hands-On Projects with Arduino, Python, and Raspberry Pi\" by Rodrigo J. Hernandez."
@@ -441,7 +442,7 @@
     {
       "organization": "Packt Publishing",
       "position": "Technical Reviewer — Raspberry Pi and MQTT Essentials",
-      "url": "https://www.google.com/search?kgmid=%2Fg%2F11s7ntytww&q=rasperyypi+and+mqtt+packt+raspberry+pi+and+mqtt+essentials",
+      "url": "https://www.packtpub.com/en-us/product/raspberry-pi-and-mqtt-essentials-9781803244488",
       "startDate": "2022",
       "endDate": "2022",
       "summary": "Reviewed \"Raspberry Pi and MQTT Essentials\" by Dhairya Parikh, covering Raspberry Pi, MQTT brokers, Node-RED dashboards, and IoT prototypes."
